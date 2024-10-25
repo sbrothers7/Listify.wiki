@@ -1,5 +1,7 @@
-# Welcome to the Listify wiki!
+**Welcome to the Listify wiki!**
 
-About
+***
 
-Troubleshooting
+#About
+
+#Troubleshooting
