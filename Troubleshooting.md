@@ -1,3 +1,1 @@
-# Troubleshooting
-
-## The page isn't updating
+# The page isn't updating
