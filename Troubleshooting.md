@@ -1,14 +1,14 @@
 # The page isn't updating
 Github stores cache files on your browser, preventing the page from syncing changes from the repository. 
 
-You may need to either:
+**You may need to either:**
 1. Erase cached files for the website, or
 2. Open the wesbsite in an incognito window
 
 for changes to apply.
 
 
-For option 1 if you're using Chrome:
+**For option 1 if you're using Chrome:**
 1. CMD + , on mac or CTRL + , on windows
 2. search for "Delete browsing data" in settings
 3. Uncheck all boxes except "Cached images and files" and click on "Delete data"
