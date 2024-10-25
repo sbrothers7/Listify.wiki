@@ -1,4 +1,4 @@
-# The page isn't updating
+# The Page Isn't Updating
 Github stores cache files on your browser, preventing the page from syncing changes from the repository. 
 
 **You may need to either:**
