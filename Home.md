@@ -1,5 +1,6 @@
-**Welcome to the Listify wiki!**
+# Welcome to the Listify Wiki
 
-[About](https://github.com/sbrothers7/Listify/wiki/About)
+## Index
+> [About](https://github.com/sbrothers7/Listify/wiki/About)
 
-[Troubleshooting](https://github.com/sbrothers7/Listify/wiki/Troubleshooting)
+> [Troubleshooting](https://github.com/sbrothers7/Listify/wiki/Troubleshooting)
